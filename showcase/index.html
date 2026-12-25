@@ -29,6 +29,7 @@ h1{font-size:clamp(32px,3.3vw,48px);font-weight:700}
 .card{margin:0}
 .wide{grid-column:span 3}
 .play{display:block;position:relative;width:100%;padding:0;border:0;background:#000;cursor:pointer;aspect-ratio:9/16;overflow:hidden;border-radius:4px}
+.wide:nth-child(2):last-child{grid-column:1/-1}
 .wide .play{aspect-ratio:16/9}
 .play img{width:100%;height:100%;object-fit:cover;display:block}
 .on video,.on iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
@@ -88,6 +89,16 @@ figcaption time{grid-column:2;grid-row:1;color:var(--mute);font-variant-numeric:
           <span class="tri" aria-hidden="true"></span>
         </button>
         <figcaption><b><bdi>دوزان</bdi></b><span>استعراض جهاز ALMA</span><time>0:50</time></figcaption>
+      </figure>
+    </section>
+    <section class="row">
+      <h2>مؤسسات</h2>
+      <figure class="card wide">
+        <button class="play" type="button" data-src="v/unicef.mp4" aria-label="شغّل: UNICEF، فيلم حملة يونيسف والكويت">
+          <img src="img/unicef.jpg" alt="أطفال في مدرسة داخل فيلم يونيسف" width="1280" height="720" loading="lazy">
+          <span class="tri" aria-hidden="true"></span>
+        </button>
+        <figcaption><b><bdi>UNICEF</bdi></b><span>فيلم حملة يونيسف والكويت</span><time>0:56</time></figcaption>
       </figure>
     </section>
     <section class="row">
