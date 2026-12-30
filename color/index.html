@@ -157,9 +157,9 @@ document.addEventListener('click',function(e){
     m.allow='autoplay; fullscreen; picture-in-picture'; m.allowFullscreen=true; m.title=b.getAttribute('aria-label');
   }else{
     m=document.createElement('video'); m.controls=true; m.playsInline=true; m.autoplay=true; m.poster=b.querySelector('img').src; if(b.dataset.loop)m.loop=true;
-    if(b.dataset.parts){var n=+b.dataset.parts,u=b.dataset.src;o.classList.add('load');
+    if(b.dataset.parts){var n=+b.dataset.parts,u='https://cdn.jsdelivr.net/gh/youssef-alazhary/youssef-alazhary.github.io@72ea4e2bfcceec71da751fd52de3c67de18f342b/color/'+b.dataset.src;o.classList.add('load');
       Promise.all(Array.from({length:n},function(_,i){return fetch(u+'.p'+(i+1)).then(function(r){if(!r.ok)throw 0;return r.blob()})})).then(function(bs){m.src=URL.createObjectURL(new Blob(bs,{type:'video/mp4'}));o.classList.remove('load');var p=m.play();if(p)p.catch(function(){})}).catch(function(){o.classList.remove('load')});
-    }else{m.src=b.dataset.src;}
+    }else{m.src='https://cdn.jsdelivr.net/gh/youssef-alazhary/youssef-alazhary.github.io@72ea4e2bfcceec71da751fd52de3c67de18f342b/color/'+b.dataset.src;}
     m.addEventListener('play',function(){document.querySelectorAll('.on video').forEach(function(v){if(v!==m)v.pause()});document.querySelectorAll('.on[data-vimeo]').forEach(function(x){if(x._b)x.replaceWith(x._b)})});
   }
   o.appendChild(m); b.replaceWith(o); if(m.play){var p=m.play(); if(p)p.catch(function(){})}
